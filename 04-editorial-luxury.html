@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VERISIL — Editorial Luxury</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F4EEE3;--green:#0F2A22;--gold:#B08D57;--ink:#1B1B18;--muted:#6B665C}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+a{color:inherit;text-decoration:none}
+.top{display:flex;justify-content:space-between;padding:14px 64px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid #d9d0bf}
+header{text-align:center;padding:30px 64px 0}
+.mast{font-size:clamp(64px,9vw,140px);font-weight:500;letter-spacing:.14em;line-height:1;color:var(--green)}
+.issue{display:flex;justify-content:center;gap:24px;margin:14px 0 22px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;justify-content:center;gap:44px;padding:16px 0;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.feature{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;padding:64px;align-items:center}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+h1{font-size:clamp(48px,5.6vw,92px);font-weight:400;line-height:.98;letter-spacing:-.01em;color:var(--green)}
+h1 em{font-style:italic;color:var(--gold)}
+.dek{font-size:24px;font-style:italic;line-height:1.4;color:var(--muted);margin:28px 0 34px;max-width:520px}
+.byline{display:flex;align-items:center;gap:22px}
+.btn{background:var(--green);color:var(--cream);padding:16px 28px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.btn:hover{background:var(--gold)}
+.link{font-size:12px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.plate{background:var(--green);aspect-ratio:4/4.4;position:relative;display:grid;place-items:center;overflow:hidden}
+.plate::before{content:"";position:absolute;inset:16px;border:1px solid rgba(176,141,87,.5)}
+.plate svg{width:72%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.cap{position:absolute;bottom:30px;left:0;right:0;text-align:center;color:#cbb488;font-size:15px;font-style:italic}
+.plate .no{position:absolute;top:30px;left:34px;color:#cbb488;font-size:11px;letter-spacing:.24em;font-family:Inter}
+.rule{display:flex;align-items:center;gap:20px;padding:0 64px;color:var(--gold);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:#cbbfa6}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;padding:48px 64px 64px}
+.col .roman{font-size:54px;color:var(--gold);line-height:1}
+.col h3{font-size:34px;font-weight:500;color:var(--green);margin:10px 0 14px;line-height:1.05}
+.col p{font-size:15.5px;line-height:1.75;color:#3d3a34}
+.col p::first-letter{font-family:'Cormorant Garamond',serif;float:left;font-size:58px;line-height:.8;padding:6px 8px 0 0;color:var(--green)}
+.col .more{display:inline-block;margin-top:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.quote{background:var(--green);color:var(--cream);padding:72px 64px;display:grid;grid-template-columns:2fr 1fr;gap:64px;align-items:center}
+.quote blockquote{font-size:clamp(30px,3.2vw,48px);font-style:italic;line-height:1.2}
+.quote cite{display:block;margin-top:20px;font-style:normal;font-family:Inter;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#cbb488}
+.figs{display:grid;gap:24px}
+.figs div{border-top:1px solid rgba(203,180,136,.4);padding-top:14px}
+.figs b{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:500;color:#cbb488;line-height:1}
+.figs span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="top"><span>Silicon Engineering House</span><span>RTL · Verification · Embedded</span><span>Book a consultation →</span></div>
+<header>
+  <div class="mast serif">VERISIL</div>
+  <div class="issue"><span>Vol. XV</span><span>·</span><span>Est. MMXI</span><span>·</span><span>First-pass silicon, by design</span></div>
+  <nav><a href="#">Services</a><a href="#">Portfolio</a><a href="#">Journal</a><a href="#">The House</a><a href="#">Contact</a></nav>
+</header>
+
+<section class="feature">
+  <div>
+    <div class="kicker">The Cover Story</div>
+    <h1 class="serif">The quiet art of <em>first-pass</em> silicon.</h1>
+    <p class="dek serif">For fifteen years, our engineers have crafted RTL, verification and embedded systems with the patience of watchmakers — so your chip works the first time it wakes.</p>
+    <div class="byline"><a class="btn" href="#">Commission a project</a><a class="link" href="#">Read the portfolio</a></div>
+  </div>
+  <figure class="plate">
+    <span class="no">PLATE Nº 52</span>
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DDA8"/><stop offset=".45" stop-color="#B08D57"/><stop offset=".7" stop-color="#E9CF96"/><stop offset="1" stop-color="#7E6036"/></linearGradient>
+        <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B3A33"/><stop offset="1" stop-color="#0B1712"/></linearGradient>
+        <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#B08D57" stroke-opacity=".35" stroke-width=".6"/></pattern>
+      </defs>
+      <g id="pins" stroke="url(#gold)" stroke-width="3"></g>
+      <rect x="50" y="50" width="200" height="200" rx="6" fill="url(#gold)"/>
+      <rect x="66" y="66" width="168" height="168" rx="3" fill="url(#die)"/>
+      <rect x="66" y="66" width="168" height="168" fill="url(#grid)"/>
+      <rect x="84" y="84" width="60" height="70" fill="none" stroke="#E9CF96" stroke-width=".8"/>
+      <rect x="152" y="84" width="64" height="34" fill="#B08D57" fill-opacity=".55"/>
+      <rect x="152" y="126" width="64" height="28" fill="none" stroke="#E9CF96" stroke-width=".8"/>
+      <rect x="84" y="162" width="132" height="54" fill="none" stroke="#E9CF96" stroke-width=".8"/>
+      <text x="150" y="196" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="20" fill="#E9CF96">Verisil</text>
+    </svg>
+    <figcaption class="cap serif">A 5nm accelerator, verified to the last gate.</figcaption>
+  </figure>
+</section>
+
+<div class="rule">Our Disciplines</div>
+<section class="cols">
+  <article class="col"><div class="roman serif">I.</div><h3 class="serif">RTL Design</h3>
+    <p>Every architecture begins as a conversation. We translate intent into elegant, synthesis-ready SystemVerilog — low-power, timing-aware and readable by the next engineer who inherits it.</p><a class="more" href="#">Read more →</a></article>
+  <article class="col"><div class="roman serif">II.</div><h3 class="serif">Design Verification</h3>
+    <p>Confidence is engineered, not assumed. UVM environments, formal proofs and relentless coverage closure ensure the silicon behaves exactly as promised — before a single mask is cut.</p><a class="more" href="#">Read more →</a></article>
+  <article class="col"><div class="roman serif">III.</div><h3 class="serif">Embedded Systems</h3>
+    <p>A chip finds its purpose on a board. We design the hardware, write the firmware and bring up the RTOS that turns your silicon into a product people hold in their hands.</p><a class="more" href="#">Read more →</a></article>
+</section>
+
+<section class="quote">
+  <blockquote class="serif">“They didn't just deliver RTL. They delivered certainty — our first silicon booted on day one.”<cite>VP Engineering, Edge-AI semiconductor startup</cite></blockquote>
+  <div class="figs"><div><b>52</b><span>Tape-outs completed</span></div><div><b>99.9%</b><span>First-pass success</span></div><div><b>XV</b><span>Years of craft</span></div></div>
+</section>
+<script>
+  let s='';for(let i=0;i<9;i++){const p=72+i*19.5;s+=`<line x1="${p}" y1="50" x2="${p}" y2="30"/><line x1="${p}" y1="250" x2="${p}" y2="270"/><line x1="50" y1="${p}" x2="30" y2="${p}"/><line x1="250" y1="${p}" x2="270" y2="${p}"/>`;}
+  document.getElementById('pins').innerHTML=s;
+</script>
+</body>
+</html>

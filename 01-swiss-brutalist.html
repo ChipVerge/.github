@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VERISIL — Swiss Brutalist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F2EFE8;--ink:#0B0B0B;--sig:#FF4F00}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:'Inter Tight',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:'JetBrains Mono',monospace}
+a{color:inherit;text-decoration:none}
+nav{display:grid;grid-template-columns:1fr auto auto;gap:48px;align-items:center;padding:22px 40px;border-bottom:2px solid var(--ink)}
+.brand{font-weight:900;font-size:24px;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
+.brand i{width:16px;height:16px;background:var(--sig);display:inline-block}
+nav ul{display:flex;gap:36px;list-style:none;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+nav a:hover{color:var(--sig)}
+.nav-cta{border:2px solid var(--ink);padding:10px 18px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.nav-cta:hover{background:var(--ink);color:var(--paper)}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--ink);font-size:11px;text-transform:uppercase}
+.meta div{padding:10px 40px;border-right:1px solid var(--ink)}
+.meta div:last-child{border-right:0}
+.hero{display:grid;grid-template-columns:1.65fr 1fr;border-bottom:2px solid var(--ink);min-height:620px}
+.hero-l{padding:56px 40px 44px;display:flex;flex-direction:column;justify-content:center;border-right:2px solid var(--ink)}
+h1{font-size:clamp(60px,8.4vw,156px);line-height:1;font-weight:900;letter-spacing:-.035em;text-transform:uppercase}
+h1 span{color:var(--sig)}
+.lede{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:48px}
+.lede p{max-width:440px;font-size:19px;line-height:1.45}
+.btn{display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--paper);padding:20px 28px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.06em;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--sig)}
+.hero-r{position:relative;background:var(--ink);overflow:hidden}
+.hero-r svg{width:100%;height:100%;display:block}
+.tag{position:absolute;left:20px;bottom:20px;color:var(--ink);font-size:11px;background:var(--sig);padding:6px 10px;text-transform:uppercase}
+.tag2{position:absolute;right:20px;top:20px;color:var(--paper);font-size:11px;text-transform:uppercase;opacity:.7}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;padding:22px 40px;border-bottom:1px solid var(--ink)}
+.sec-head h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:2px solid var(--ink)}
+.svc{padding:40px;border-right:1px solid var(--ink);min-height:380px;display:flex;flex-direction:column;justify-content:space-between;transition:background .25s,color .25s;cursor:pointer}
+.svc:last-child{border-right:0}
+.svc:hover{background:var(--ink);color:var(--paper)}
+.svc:hover .num{color:var(--sig)}
+.num{font-size:112px;font-weight:900;letter-spacing:-.06em;line-height:.9;transition:color .25s}
+.svc h3{font-size:32px;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;margin:28px 0 12px;line-height:1}
+.svc p{font-size:15px;line-height:1.5;max-width:330px}
+.svc ul{list-style:none;margin-top:24px;font-size:11px;display:flex;flex-wrap:wrap;gap:6px;text-transform:uppercase}
+.svc li{border:1px solid currentColor;padding:5px 9px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:36px 40px;border-right:1px solid var(--ink)}
+.stat:last-child{border-right:0;background:var(--sig)}
+.stat b{display:block;font-size:80px;font-weight:900;letter-spacing:-.06em;line-height:1}
+.stat span{font-size:11px;text-transform:uppercase}
+.marquee{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;white-space:nowrap;padding:18px 0;font-size:44px;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;background:var(--ink);color:var(--paper)}
+.marquee div{display:inline-block;animation:m 32s linear infinite}
+.marquee em{color:var(--sig);font-style:normal;margin:0 28px}
+@keyframes m{to{transform:translateX(-50%)}}
+footer{padding:24px 40px;display:flex;justify-content:space-between;font-size:11px;text-transform:uppercase}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#"><i></i>VERISIL</a>
+  <ul><li><a href="#">Work</a></li><li><a href="#">Services</a></li><li><a href="#">Lab</a></li><li><a href="#">About</a></li></ul>
+  <a class="nav-cta" href="#">Start a project ↗</a>
+</nav>
+<div class="meta mono">
+  <div>Est. 2011</div><div>RTL → GDSII → Board</div><div>3nm – 28nm</div><div>Dhaka / Remote</div>
+</div>
+
+<section class="hero">
+  <div class="hero-l">
+    <h1>Silicon,<br><span>engineered.</span></h1>
+    <div class="lede">
+      <p>We design, verify and bring up the chips and embedded systems behind tomorrow's products — RTL that tapes out right the first time.</p>
+      <a class="btn" href="#">See our work →</a>
+    </div>
+  </div>
+  <div class="hero-r">
+    <span class="tag2 mono">Fig. 01 — SoC floorplan</span>
+    <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="pad" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#0B0B0B"/><rect x="2" y="2" width="6" height="6" fill="#262626"/></pattern>
+        <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#0B0B0B"/><rect width="1.4" height="5" fill="#F2EFE8" opacity=".55"/></pattern>
+        <pattern id="cells" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#0B0B0B"/><rect width="5" height="5" fill="#F2EFE8" opacity=".18"/></pattern>
+      </defs>
+      <rect width="400" height="600" fill="url(#pad)"/>
+      <rect x="40" y="80" width="320" height="440" fill="#0B0B0B" stroke="#F2EFE8" stroke-width="2"/>
+      <rect x="58" y="98" width="150" height="190" fill="url(#cells)" stroke="#F2EFE8"/>
+      <rect x="218" y="98" width="124" height="96" fill="#FF4F00"/>
+      <rect x="218" y="204" width="124" height="84" fill="url(#hatch)" stroke="#F2EFE8"/>
+      <rect x="58" y="298" width="284" height="92" fill="url(#cells)" stroke="#F2EFE8"/>
+      <rect x="58" y="400" width="96" height="102" fill="none" stroke="#F2EFE8"/>
+      <rect x="164" y="400" width="178" height="102" fill="#F2EFE8"/>
+      <g font-family="JetBrains Mono,monospace" font-size="10" fill="#F2EFE8">
+        <text x="66" y="116">CPU_CLUSTER</text>
+        <text x="226" y="116" fill="#0B0B0B">NPU</text>
+        <text x="226" y="222">NOC</text>
+        <text x="66" y="316">SRAM 8MB</text>
+        <text x="66" y="418">PLL</text>
+        <text x="172" y="418" fill="#0B0B0B">DDR5 PHY</text>
+      </g>
+    </svg>
+    <span class="tag mono">Tape-out #52 · 5nm</span>
+  </div>
+</section>
+
+<div class="sec-head"><h2 class="mono">Services</h2><span class="mono" style="font-size:11px">(03)</span></div>
+<section class="services">
+  <article class="svc">
+    <div class="num">01</div>
+    <div><h3>RTL Design</h3><p>Micro-architecture and synthesis-ready SystemVerilog for SoCs, accelerators and high-speed IP.</p>
+    <ul class="mono"><li>SystemVerilog</li><li>Low power</li><li>CDC / RDC</li></ul></div>
+  </article>
+  <article class="svc">
+    <div class="num">02</div>
+    <div><h3>Design<br>Verification</h3><p>UVM environments, formal property checking and coverage closure you can sign off on.</p>
+    <ul class="mono"><li>UVM</li><li>Formal</li><li>Coverage</li></ul></div>
+  </article>
+  <article class="svc">
+    <div class="num">03</div>
+    <div><h3>Embedded<br>Systems</h3><p>Board design, firmware, RTOS and FPGA bring-up — from schematic to shipping product.</p>
+    <ul class="mono"><li>PCB</li><li>Firmware / RTOS</li><li>FPGA</li></ul></div>
+  </article>
+</section>
+
+<section class="stats">
+  <div class="stat"><b>52</b><span class="mono">Tape-outs</span></div>
+  <div class="stat"><b>99.9%</b><span class="mono">First-pass silicon</span></div>
+  <div class="stat"><b>140</b><span class="mono">Engineers</span></div>
+  <div class="stat"><b>15y</b><span class="mono">In the fab trenches</span></div>
+</section>
+
+<div class="marquee"><div>RTL Design<em>●</em>Verification<em>●</em>Embedded Systems<em>●</em>First-pass silicon<em>●</em>RTL Design<em>●</em>Verification<em>●</em>Embedded Systems<em>●</em>First-pass silicon<em>●</em></div></div>
+
+<footer class="mono"><span>© 2026 Verisil Ltd.</span><span>hello@verisil.io</span></footer>
+</body>
+</html>

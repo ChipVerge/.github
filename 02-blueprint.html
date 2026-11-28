@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VERISIL — Blueprint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bp:#0F3C8F;--line:#EAF1FF;--dim:#9DBDFF;--hl:#FFD54A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background-color:var(--bp);color:var(--line);font-family:'Space Grotesk',sans-serif;
+  background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:100px 100px,100px 100px,20px 20px,20px 20px;-webkit-font-smoothing:antialiased}
+.mono{font-family:'IBM Plex Mono',monospace}
+a{color:inherit;text-decoration:none}
+.frame{margin:22px;border:2px solid var(--line);position:relative;min-height:calc(100vh - 44px)}
+.frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(234,241,255,.45);pointer-events:none}
+.ticks{position:absolute;left:0;right:0;top:-18px;display:flex;justify-content:space-around;font-size:10px;color:var(--dim)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 44px;border-bottom:1px solid rgba(234,241,255,.45)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;letter-spacing:.18em}
+.brand svg{width:30px;height:30px}
+nav ul{display:flex;gap:34px;list-style:none;font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+nav ul a:hover{color:var(--hl)}
+.cta{border:1px solid var(--line);padding:10px 18px;font-size:12px;text-transform:uppercase;letter-spacing:.14em;transition:all .2s}
+.cta:hover{background:var(--line);color:var(--bp)}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;padding:56px 44px 40px;align-items:center}
+.eyebrow{font-size:12px;color:var(--hl);letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px}
+h1{font-size:clamp(44px,5.4vw,84px);line-height:.98;font-weight:700;letter-spacing:-.02em}
+h1 u{text-decoration:none;border-bottom:3px dashed var(--hl)}
+.hero p{margin:26px 0 34px;font-size:18px;line-height:1.55;max-width:500px;color:#D3E1FF}
+.btns{display:flex;gap:14px}
+.btn{background:var(--hl);color:#0B2A66;padding:15px 24px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.btn.o{background:transparent;color:var(--line);border:1px solid var(--line)}
+.drawing{width:100%;height:auto}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 3.2s ease forwards}
+.d2{animation-delay:.6s}.d3{animation-delay:1.2s}.d4{animation-delay:1.8s}
+@keyframes d{to{stroke-dashoffset:0}}
+.fade{opacity:0;animation:f 1s 2.4s forwards}@keyframes f{to{opacity:1}}
+.details{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(234,241,255,.45)}
+.det{padding:34px 44px 40px;border-right:1px solid rgba(234,241,255,.45);transition:background .25s}
+.det:last-child{border-right:0}
+.det:hover{background:rgba(255,255,255,.05)}
+.det-h{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.det svg{width:100%;height:120px;margin-bottom:18px}
+.det h3{font-size:24px;font-weight:700;margin-bottom:10px}
+.det p{font-size:15px;line-height:1.5;color:#D3E1FF}
+.det .spec{margin-top:16px;font-size:11px;color:var(--hl);letter-spacing:.08em}
+.titleblock{position:absolute;right:28px;bottom:28px;display:grid;grid-template-columns:auto auto;border:1px solid var(--line);font-size:10px;background:var(--bp)}
+.titleblock div{padding:6px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.titleblock div:nth-child(2n){border-right:0}
+.titleblock div:nth-last-child(-n+2){border-bottom:0}
+.titleblock b{display:block;font-size:13px;font-weight:500;color:var(--line)}
+.stats{display:flex;gap:56px;padding:30px 44px 90px;border-top:1px solid rgba(234,241,255,.45)}
+.stats b{font-size:44px;font-weight:700;display:block}
+.stats span{font-size:11px;color:var(--dim);letter-spacing:.14em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="ticks mono"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+  <nav>
+    <a class="brand" href="#">
+      <svg viewBox="0 0 30 30" fill="none" stroke="#EAF1FF" stroke-width="1.5"><rect x="7" y="7" width="16" height="16"/><rect x="11" y="11" width="8" height="8" fill="#FFD54A" stroke="none"/><path d="M11 7V3M15 7V3M19 7V3M11 23v4M15 23v4M19 23v4M7 11H3M7 15H3M7 19H3M23 11h4M23 15h4M23 19h4"/></svg>
+      VERISIL
+    </a>
+    <ul class="mono"><li><a href="#">Services</a></li><li><a href="#">Capabilities</a></li><li><a href="#">Projects</a></li><li><a href="#">About</a></li></ul>
+    <a class="cta mono" href="#">Request a spec review</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow mono">// DWG VRS-001 · Silicon engineering services</div>
+      <h1>Every great chip starts as a <u>precise drawing.</u></h1>
+      <p>From micro-architecture to verified RTL to the board it lives on — we engineer silicon with the rigour of a blueprint and ship it first time right.</p>
+      <div class="btns"><a class="btn" href="#">Explore services</a><a class="btn o" href="#">View projects</a></div>
+    </div>
+    <svg class="drawing" viewBox="0 0 560 460" fill="none" stroke="#EAF1FF" stroke-width="1.4" aria-hidden="true">
+      <!-- package -->
+      <rect class="draw" x="130" y="80" width="300" height="300"/>
+      <rect class="draw d2" x="190" y="140" width="180" height="180"/>
+      <!-- die blocks -->
+      <g class="draw d3" stroke-width="1">
+        <rect x="202" y="152" width="74" height="70"/><rect x="284" y="152" width="74" height="40"/><rect x="284" y="200" width="74" height="22"/>
+        <rect x="202" y="230" width="156" height="40"/><rect x="202" y="278" width="48" height="30"/><rect x="258" y="278" width="100" height="30"/>
+      </g>
+      <rect x="284" y="152" width="74" height="40" fill="#FFD54A" fill-opacity=".85" stroke="none" class="fade"/>
+      <!-- pins generated -->
+      <g id="pins" class="draw d4" stroke-width="1"></g>
+      <!-- dimensions -->
+      <g stroke="#9DBDFF" stroke-width="1" class="fade">
+        <path d="M130 410H430M130 402v16M430 402v16"/><path d="M136 410l-6-3v6zM424 410l6-3v6z" fill="#9DBDFF"/>
+        <path d="M470 80V380M462 80h16M462 380h16"/><path d="M470 86l-3-6h6zM470 374l-3 6h6z" fill="#9DBDFF"/>
+        <path d="M321 152L470 30H530"/><path d="M230 300L60 360H20"/><path d="M370 140L440 50"/>
+      </g>
+      <g class="fade mono" font-family="IBM Plex Mono,monospace" font-size="11" fill="#EAF1FF" stroke="none">
+        <text x="250" y="430">17.00 mm</text>
+        <text x="478" y="236" transform="rotate(90 478 236)">17.00 mm</text>
+        <text x="478" y="26" fill="#FFD54A">A — NPU CORE</text>
+        <text x="20" y="352">B — DDR5 PHY</text>
+        <text x="410" y="44">FCBGA-484</text>
+        <text x="208" y="168" font-size="9">CPU x4</text>
+        <text x="208" y="246" font-size="9">SRAM 8MB</text>
+        <text x="264" y="296" font-size="9">PHY</text>
+      </g>
+    </svg>
+  </section>
+
+  <section class="details">
+    <article class="det">
+      <div class="det-h mono"><span>Detail A</span><span>Scale 4:1</span></div>
+      <svg viewBox="0 0 300 120" fill="none" stroke="#EAF1FF" stroke-width="1.4">
+        <path d="M60 25h40a35 35 0 0 1 0 70H60z"/><path d="M20 40h40M20 80h40M135 60h40"/>
+        <path d="M185 30h50l20 30-20 30h-50l12-30z"/><path d="M175 60h22M255 60h30"/>
+        <circle cx="20" cy="40" r="3" fill="#FFD54A" stroke="none"/><circle cx="20" cy="80" r="3" fill="#FFD54A" stroke="none"/>
+      </svg>
+      <h3>RTL Design</h3>
+      <p>Micro-architecture, synthesis-ready SystemVerilog and low-power design for SoCs and custom accelerators.</p>
+      <div class="spec mono">SV · UPF · CDC/RDC · LINT-CLEAN</div>
+    </article>
+    <article class="det">
+      <div class="det-h mono"><span>Detail B</span><span>Scale 1:1</span></div>
+      <svg viewBox="0 0 300 120" fill="none" stroke="#EAF1FF" stroke-width="1.4">
+        <path d="M10 30h20v-16h20v16h20v-16h20v16h20v-16h20v16h20v-16h20v16h20v-16h20v16h20v-16h20v16h20" />
+        <path d="M10 70h40v-16h60v16h30v-16h90v16h70" stroke="#9DBDFF"/>
+        <path d="M10 108h100v-16h40v16h140" stroke="#FFD54A"/>
+        <path d="M150 4v116" stroke-dasharray="4 4" stroke="#FFD54A"/>
+      </svg>
+      <h3>Design Verification</h3>
+      <p>UVM testbenches, formal property checking and coverage closure — verified before it costs you a mask set.</p>
+      <div class="spec mono">UVM · SVA · FORMAL · 100% COVERAGE</div>
+    </article>
+    <article class="det">
+      <div class="det-h mono"><span>Detail C</span><span>Scale 2:1</span></div>
+      <svg viewBox="0 0 300 120" fill="none" stroke="#EAF1FF" stroke-width="1.4">
+        <rect x="20" y="10" width="260" height="100" rx="6"/><rect x="120" y="35" width="60" height="50"/>
+        <path d="M120 45H60V25M120 60H40M120 75H70v20M180 45h60V25M180 60h70M180 75h40v20"/>
+        <circle cx="60" cy="25" r="4"/><circle cx="40" cy="60" r="4"/><circle cx="70" cy="95" r="4"/><circle cx="240" cy="25" r="4"/><circle cx="250" cy="60" r="4"/><circle cx="220" cy="95" r="4"/>
+        <rect x="134" y="48" width="32" height="24" fill="#FFD54A" stroke="none"/>
+      </svg>
+      <h3>Embedded Systems</h3>
+      <p>Board design, firmware, RTOS integration and FPGA bring-up — from schematic to a product in hand.</p>
+      <div class="spec mono">PCB · RTOS · BARE-METAL · FPGA</div>
+    </article>
+  </section>
+
+  <section class="stats">
+    <div><b>52</b><span class="mono">Tape-outs</span></div>
+    <div><b>99.9%</b><span class="mono">First-pass silicon</span></div>
+    <div><b>3–28nm</b><span class="mono">Process nodes</span></div>
+  </section>
+
+  <div class="titleblock mono">
+    <div>Drawn by<b>VERISIL</b></div><div>Dwg no.<b>VRS-001</b></div>
+    <div>Rev<b>A</b></div><div>Sheet<b>1 of 1</b></div>
+  </div>
+</div>
+<script>
+  const g=document.getElementById('pins');let s='';
+  for(let i=0;i<11;i++){const p=150+i*26;s+=`M${p} 80V60M${p} 380V400M130 ${p}H110M430 ${p}H450`;}
+  g.innerHTML=`<path d="${s}"/>`;
+</script>
+</body>
+</html>
